@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Regalo 💖</title>
+
+
+<style>
+/* 🖤 PANTALLA FINAL */
+#result{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:black;
+    color:white;
+    overflow-y:auto;
+    font-family: "Times New Roman", serif;
+}
+
+/* 🖼️ FONDO TRANSPARENTE */
+.background-img{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0.2;
+    z-index:0;
+}
+
+/* 📸 FOTO PEQUEÑA */
+.main-img{
+    width:200px;
+    border-radius:15px;
+    margin-top:50px;
+    z-index:1;
+}
+
+/* 📜 CONTENIDO */
+.content{
+    position:relative;
+    z-index:1;
+    padding:20px;
+    max-width:600px;
+    margin:auto;
+}
+/* 🎨 FONDO DE LA PÁGINA */
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg, #000000, #000000);
+    font-family: Arial;
+    overflow:hidden;
+    text-align:center;
+}
+
+/* CONTENEDOR GENERAL */
+.container{
+    position:relative;
+}
+
+/* 🎁 CAJA DE REGALO */
+.box{
+    width:200px;
+    height:200px;
+    background:#ff0000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+/* OCULTAR ELEMENTOS */
+.hidden{
+    display:none;
+}
+
+/* BOTONES */
+button{
+    padding:10px 20px;
+    font-size:18px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* BOTÓN SÍ */
+#yes{
+    background:green;
+    color:white;
+}
+
+/* BOTÓN NO (SE VA A MOVER) */
+#no{
+    background:red;
+    color:white;
+    position:fixed; /* 🔥 IMPORTANTE */
+    left:50%;
+    top:60%;
+    transform:translate(-50%, -50%);
+}
+
+/* IMAGEN */
+img{
+    width:250px;
+    border-radius:15px;
+    margin-top:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- 🎁 CAJA (CLICK PARA EMPEZAR) -->
+    <div class="box" onclick="showQuestion()">
+        <h2 style="color:white;">Abrir 🎁</h2>
+    </div>
+
+    <!-- ❓ PREGUNTA -->
+    <div id="question" class="hidden">
+       <h2 style="color:rgb(251, 251, 251);">💖 ¿Quieres ser algo serio? 💖</h2>
+
+        <!-- ✅ BOTÓN SÍ -->
+        <button id="yes" onclick="accept()">Sí 💘</button>
+
+        <!-- ❌ BOTÓN NO -->
+        <button id="no" onmouseover="moveNo()">No 😢</button>
+    </div>
+
+<div id="result" class="hidden">
+
+    <!-- 🖤 FONDO CON FOTO TRANSPARENTE -->
+    <img src="c:\Users\codec\Downloads\WhatsApp Image 2026-04-06 at 5.00.30 PM.jpeg" class="background-img">
+
+    <div class="content">
+
+        <!-- 📸 FOTO PEQUEÑA -->
+        <img src="c:\Users\codec\Downloads\WhatsApp Image 2026-04-06 at 5.00.30 PM.jpeg" class="main-img">
+
+        <!-- 💌 MENSAJE -->
+        <h2>💖 Para ti, perdon por lo largo 💖</h2>
+        <p>
+            De Alim Yusseff para ti  💖 <br><br>
+           puess que te puedo decir jaja... 😍<br><br>
+            Amor… 🖤
+
+No sé muy bien por dónde empezar, pero quería escribirte esto porque hay muchas cosas que a veces no digo cuando te tengo al frente (más que todo porque contigo me pongo tímido 😅).
+
+Hace un año y medio que te conozco, y si soy sincero, al principio solo pensé “uff… qué pelada tan linda”, pero nunca imaginé que iba a terminar sintiendo todo esto. Y ahora estoy aquí, intentándolo contigo, dejando que todo fluya, pero sintiendo algo muy real de mi parte.
+
+Me acuerdo de muchas cosas, como cuando te regalé chocolates o cuando te llevé flores… y aunque en algún momento me alejé porque sentía más de lo que podía manejar, entendí algo que no puedo ignorar: cuando no estabas, sentía un vacío muy raro, una soledad que no me gustaba nada. Ahí fue cuando me di cuenta de que lo que siento por ti es de verdad.
+
+Me gusta mucho cómo eres, lo parchada que eres conmigo, cómo puedo reírme contigo y pasar el rato sin necesidad de nada más. Y sí… aunque a veces me regañes (y fuerte 😤😂), a mí me gusta, porque siento que te importo y que estás pendiente de mí.
+
+Tu sonrisa… de verdad me pierde. Y cuando estoy contigo me pasa algo raro: me pongo tímido, pero al mismo tiempo siento una paz que no encuentro en otro lado.
+
+Me gustan mucho esos momentos simples contigo, como cuando vamos al mirador, hablamos o parchamos en el carro… para mí eso vale demasiado.
+
+Quiero que sepas algo claro: yo estoy aquí porque quiero que seas tú. No es por lo físico (aunque sí, estás hermosa 😌), es por cómo eres, por tu forma de ser y por cómo me haces sentir.
+
+De mi parte, quiero hacer las cosas bien. Quiero respetarte, cuidarte, ser serio contigo y hacerte sentir amada. Y sobre todo, quiero que nunca dudes de mi fidelidad ni de la confianza que tengo en ti.
+
+No voy a decir cosas exageradas ni promesas de película 😅, pero sí algo muy real: voy a estar para ti pase lo que pase. Cuando estés bien, cuando no tanto, cuando quieras hablar o cuando solo necesites a alguien ahí.
+
+Yo quiero que lo nuestro sea eso… algo real, tranquilo, bonito… dos personas que se quieren, que se ríen, que se entienden y que están intentando algo de verdad, dejando que todo fluya.
+
+Te quiero mucho, amor. 🖤
+ 
+        </p>
+
+    </div>
+
+</div>
+
+</div>
+
+<!-- 🎵 MÚSICA -->
+<!-- 👉 CAMBIA "tu-cancion.mp3" POR TU CANCIÓN -->
+<audio id="music" loop>
+    <source src="c:\Users\codec\Downloads\Joan Sebastian, Calibre 50 - Que Sea (Lyric Video).mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+// 🎁 MOSTRAR PREGUNTA
+function showQuestion(){
+    document.querySelector(".box").style.display="none";
+    document.getElementById("question").classList.remove("hidden");
+}
+
+// ❌ BOTÓN NO SE MUEVE ALEATORIAMENTE
+function moveNo(){
+    let btn = document.getElementById("no");
+
+    // POSICIÓN ALEATORIA EN LA PANTALLA
+    let x = Math.random() * (window.innerWidth - 100);
+    let y = Math.random() * (window.innerHeight - 50);
+
+    btn.style.left = x + "px";
+    btn.style.top = y + "px";
+}
+
+// ✅ SI PRESIONA "SÍ"
+function accept(){
+    document.getElementById("question").classList.add("hidden");
+    document.getElementById("result").classList.remove("hidden");
+
+    let music = document.getElementById("music");
+    music.volume = 0.1;
+    music.play();
+}
+
+</script>
+
+</body>
+</html>
